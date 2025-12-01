@@ -1,0 +1,29 @@
+.slider-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  overflow: hidden;
+  z-index: -1; /* so login box stays visible */
+}
+
+/* Fullscreen + smooth fade */
+.slide {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* <-- This fixes half-image problem */
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;  /* smoother fade */
+}
+
+/* When active */
+.slide.active {
+  opacity: 1;
+}
